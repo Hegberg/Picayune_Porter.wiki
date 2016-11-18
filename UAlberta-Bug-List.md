@@ -6,6 +6,11 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 
 ***
 
+**Crashes**
+* UAB will cause an infinite non-responsive state from Starcraft when started on certain vanilla maps.
+
+***
+
 **Causes of Stalls**
 * Every so often the AI queues more building add-ons than actual buildings which can fit that add on, causing a lock up.
 * When mineral cluster 1 is near exhaustion, UAB creates a number of new workers.  One of these workers establishes a new Command Center.  The remaining workers remain idle until the new CC is complete.
