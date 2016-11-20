@@ -13,7 +13,6 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 
 **Build Order**
 * Adding the queue of goliaths and buildings onto the end of the build queue each time it empties causes large amounts of lag until the new queue is created
-* Vultures don't attack buildings, micro around them
 
 **Causes of Stalls**
 * Every so often the AI queues more building add-ons than actual buildings which can fit that add on, causing a lock up.
@@ -30,6 +29,7 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 * It is understood that individual units are useful for harassing enemy workers, but groups of 2 - 4 would do more damage at minimal loss in output speed.
 * When outnumbered and when no backup is available, ranged units will flee.  Enemy units give chase.  The result of this is that an opposing force gets drawn all the way to UAB’s base. This frees enemy AI from finding UAB’s base first, which gives them a substantial time advantage.
 * Would it be better to draw enemy units as far away from UAB’s base as possible?
+* Vultures don't attack buildings, micro around them
 
 ***
 
