@@ -11,6 +11,10 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 
 ***
 
+**Build Order**
+* Adding the queue of goliaths and buildings onto the end of the build queue each time it empties causes large amounts of lag until the new queue is created
+* Vultures don't attack buildings, micro around them
+
 **Causes of Stalls**
 * Every so often the AI queues more building add-ons than actual buildings which can fit that add on, causing a lock up.
 * When mineral cluster 1 is near exhaustion, UAB creates a number of new workers.  One of these workers establishes a new Command Center.  The remaining workers remain idle until the new CC is complete.
