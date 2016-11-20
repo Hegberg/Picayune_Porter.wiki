@@ -39,6 +39,7 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 * SCVs with undeposited minerals are used for scouting and building without depositing the minerals first.
 * SCVs lost to an enemy attack are not replenished.
 * Build order seems to look only three nodes ahead.  For example, say UAB has a ready barracks and minerals.  In it’s build order is [...“SCV”, “SCV”, “SCV”, “SCV”, “Marine”...].  The Marine will not be built until after the first SCV is built. 
+* Build Oder eventually stalls on building a Machine shop, nothing gets built as a result of the machine shop never getting built
 
 ***
 
