@@ -12,7 +12,7 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 ***
 
 **Build Order**
-* Adding the queue of goliaths and buildings onto the end of the build queue each time it empties causes large amounts of lag until the new queue is created
+* Adding the queue of goliaths and buildings onto the end of the build queue each time it empties causes large amounts of lag until the new queue is created first instance is at 8 min 48 secs if build order not interrupted
 
 **Causes of Stalls**
 * Every so often the AI queues more building add-ons than actual buildings which can fit that add on, causing a lock up.
