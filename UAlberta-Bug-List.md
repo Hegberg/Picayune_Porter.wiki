@@ -11,9 +11,6 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 
 ***
 
-**Build Order**
-* Adding the queue of goliaths and buildings onto the end of the build queue each time it empties causes large amounts of lag until the new queue is created first instance is at 8 min 48 secs if build order not interrupted
-
 **Causes of Stalls**
 * Every so often the AI queues more building add-ons than actual buildings which can fit that add on, causing a lock up.
 * When mineral cluster 1 is near exhaustion, UAB creates a number of new workers.  One of these workers establishes a new Command Center.  The remaining workers remain idle until the new CC is complete.
@@ -40,6 +37,11 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 * SCVs lost to an enemy attack are not replenished.
 * Build order seems to look only three nodes ahead.  For example, say UAB has a ready barracks and minerals.  In it’s build order is [...“SCV”, “SCV”, “SCV”, “SCV”, “Marine”...].  The Marine will not be built until after the first SCV is built. 
 * Build Oder eventually stalls on building a Machine shop, nothing gets built as a result of the machine shop never getting built
+
+***
+
+**Build Order**
+* Adding the queue of goliaths and buildings onto the end of the build queue each time it empties causes large amounts of lag until the new queue is created first instance is at 8 min 48 secs if build order not interrupted
 
 ***
 
