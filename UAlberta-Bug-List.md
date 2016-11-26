@@ -42,6 +42,7 @@ All of the bugs / concerns listed below were witnessed in-game with Brood Wars 1
 
 **Build Order**
 * Adding the queue of goliaths and buildings onto the end of the build queue each time it empties causes large amounts of lag until the new queue is created first instance is at 8 min 48 secs if build order not interrupted
+*At 20 someithng minutes machine shop isn't built, stops all production
 
 ***
 
